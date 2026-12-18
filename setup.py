@@ -114,7 +114,7 @@ class build_ext(_build_ext):
 ext_modules = [
     Extension(name='kenlm',
         sources=FILES + ['python/kenlm.cpp'],
-        language='C++', 
+        language='c++', 
         include_dirs=['.'] + INCLUDE_PATHS,
         depends = ['python/BuildStandalone.cmake'],
         libraries=LIBS, 
